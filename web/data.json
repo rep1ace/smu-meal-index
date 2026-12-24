@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T11:04:19",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T11:01:19",
   "today": {
     "本部": {
       "午饭": {
-        "score": 72.7,
+        "score": 60.0,
         "level": "拥挤",
-        "head_count": 2104,
+        "head_count": 1893,
         "end_time": "12:00"
       },
       "晚饭": {
-        "score": 41.3,
-        "level": "一般",
-        "head_count": 1090,
+        "score": 54.4,
+        "level": "拥挤",
+        "head_count": 1044,
         "end_time": "17:40"
       }
     },
     "顺德": {
       "午饭": {
-        "score": 16.2,
-        "level": "畅通",
-        "head_count": 1018,
+        "score": 72.5,
+        "level": "拥挤",
+        "head_count": 3048,
         "end_time": "12:30"
       },
       "晚饭": {
-        "score": 17.6,
-        "level": "畅通",
-        "head_count": 789,
+        "score": 45.9,
+        "level": "一般",
+        "head_count": 1512,
         "end_time": "17:10"
       }
     }
@@ -34,90 +34,101 @@
   "hourly": {
     "本部": [
       {
-        "end_node": 1,
-        "end_time": "08:40",
-        "head_count": 116
-      },
-      {
         "end_node": 2,
         "end_time": "09:25",
-        "head_count": 565
+        "head_count": 379
       },
       {
         "end_node": 4,
         "end_time": "11:15",
-        "head_count": 744
+        "head_count": 638
       },
       {
         "end_node": 5,
         "end_time": "12:00",
-        "head_count": 1360
+        "head_count": 1255
       },
       {
         "end_node": 7,
         "end_time": "15:55",
-        "head_count": 1233
+        "head_count": 656
       },
       {
         "end_node": 8,
         "end_time": "16:55",
-        "head_count": 466
+        "head_count": 284
       },
       {
         "end_node": 9,
         "end_time": "17:40",
-        "head_count": 624
+        "head_count": 760
       },
       {
         "end_node": 11,
         "end_time": "21:10",
-        "head_count": 746
+        "head_count": 160
       }
     ],
     "顺德": [
       {
         "end_node": 2,
         "end_time": "09:55",
-        "head_count": 1112
+        "head_count": 1202
       },
       {
         "end_node": 4,
         "end_time": "11:45",
-        "head_count": 823
+        "head_count": 2767
       },
       {
         "end_node": 5,
         "end_time": "12:30",
-        "head_count": 195
-      },
-      {
-        "end_node": 6,
-        "end_time": "14:40",
-        "head_count": 97
+        "head_count": 281
       },
       {
         "end_node": 7,
         "end_time": "15:25",
-        "head_count": 788
+        "head_count": 1153
       },
       {
         "end_node": 8,
         "end_time": "16:25",
-        "head_count": 257
+        "head_count": 144
       },
       {
         "end_node": 9,
         "end_time": "17:10",
-        "head_count": 532
-      },
-      {
-        "end_node": 11,
-        "end_time": "21:10",
-        "head_count": 57
+        "head_count": 1368
       }
     ]
   },
   "history": {
+    "2026-12-24": {
+      "本部": {
+        "午饭": {
+          "score": 60.0,
+          "level": "拥挤",
+          "head_count": 1893
+        },
+        "晚饭": {
+          "score": 54.4,
+          "level": "拥挤",
+          "head_count": 1044
+        }
+      },
+      "顺德": {
+        "午饭": {
+          "score": 72.5,
+          "level": "拥挤",
+          "head_count": 3048
+        },
+        "晚饭": {
+          "score": 45.9,
+          "level": "一般",
+          "head_count": 1512
+        }
+      }
+    },
     "2026-12-23": {
       "本部": {
         "午饭": {
@@ -261,71 +272,15 @@
           "head_count": 715
         }
       }
-    },
-    "2026-12-17": {
-      "本部": {
-        "午饭": {
-          "score": 66.0,
-          "level": "拥挤",
-          "head_count": 2034
-        },
-        "晚饭": {
-          "score": 66.4,
-          "level": "拥挤",
-          "head_count": 1203
-        }
-      },
-      "顺德": {
-        "午饭": {
-          "score": 76.3,
-          "level": "爆满",
-          "head_count": 2754
-        },
-        "晚饭": {
-          "score": 47.2,
-          "level": "一般",
-          "head_count": 1590
-        }
-      }
     }
   },
   "forecast": {
-    "2026-12-24": {
-      "本部": {
-        "午饭": {
-          "score": 60.0,
-          "level": "拥挤",
-          "head_count": 1893,
-          "end_time": "12:00"
-        },
-        "晚饭": {
-          "score": 54.4,
-          "level": "拥挤",
-          "head_count": 1044,
-          "end_time": "17:40"
-        }
-      },
-      "顺德": {
-        "午饭": {
-          "score": 73.5,
-          "level": "拥挤",
-          "head_count": 3186,
-          "end_time": "12:30"
-        },
-        "晚饭": {
-          "score": 35.2,
-          "level": "一般",
-          "head_count": 1284,
-          "end_time": "17:10"
-        }
-      }
-    },
     "2026-12-25": {
       "本部": {
         "午饭": {
-          "score": 41.0,
+          "score": 36.1,
           "level": "一般",
-          "head_count": 1281,
+          "head_count": 1199,
           "end_time": "12:00"
         },
         "晚饭": {
@@ -337,15 +292,15 @@
       },
       "顺德": {
         "午饭": {
-          "score": 97.4,
+          "score": 89.8,
           "level": "爆满",
-          "head_count": 2702,
+          "head_count": 2547,
           "end_time": "12:30"
         },
         "晚饭": {
-          "score": 21.2,
-          "level": "畅通",
-          "head_count": 850,
+          "score": 28.5,
+          "level": "一般",
+          "head_count": 951,
           "end_time": "17:10"
         }
       }
@@ -375,7 +330,7 @@
         "晚饭": {
           "score": 100.0,
           "level": "爆满",
-          "head_count": 4719,
+          "head_count": 4481,
           "end_time": "17:10"
         }
       }
@@ -427,9 +382,9 @@
       },
       "顺德": {
         "午饭": {
-          "score": 20.3,
+          "score": 20.1,
           "level": "畅通",
-          "head_count": 1270,
+          "head_count": 1248,
           "end_time": "12:30"
         },
         "晚饭": {
@@ -469,80 +424,39 @@
           "end_time": "17:10"
         }
       }
+    },
+    "2026-12-30": {
+      "本部": {
+        "午饭": {
+          "score": 83.4,
+          "level": "爆满",
+          "head_count": 2157,
+          "end_time": "12:00"
+        },
+        "晚饭": {
+          "score": 15.1,
+          "level": "畅通",
+          "head_count": 971,
+          "end_time": "17:40"
+        }
+      },
+      "顺德": {
+        "午饭": {
+          "score": 15.7,
+          "level": "畅通",
+          "head_count": 907,
+          "end_time": "12:30"
+        },
+        "晚饭": {
+          "score": 11.8,
+          "level": "畅通",
+          "head_count": 524,
+          "end_time": "17:10"
+        }
+      }
     }
   },
   "forecast_hourly": {
-    "2026-12-24": {
-      "本部": [
-        {
-          "end_node": 2,
-          "end_time": "09:25",
-          "head_count": 379
-        },
-        {
-          "end_node": 4,
-          "end_time": "11:15",
-          "head_count": 638
-        },
-        {
-          "end_node": 5,
-          "end_time": "12:00",
-          "head_count": 1255
-        },
-        {
-          "end_node": 7,
-          "end_time": "15:55",
-          "head_count": 656
-        },
-        {
-          "end_node": 8,
-          "end_time": "16:55",
-          "head_count": 284
-        },
-        {
-          "end_node": 9,
-          "end_time": "17:40",
-          "head_count": 760
-        },
-        {
-          "end_node": 11,
-          "end_time": "21:10",
-          "head_count": 160
-        }
-      ],
-      "顺德": [
-        {
-          "end_node": 2,
-          "end_time": "09:55",
-          "head_count": 1202
-        },
-        {
-          "end_node": 4,
-          "end_time": "11:45",
-          "head_count": 3015
-        },
-        {
-          "end_node": 5,
-          "end_time": "12:30",
-          "head_count": 171
-        },
-        {
-          "end_node": 7,
-          "end_time": "15:25",
-          "head_count": 1250
-        },
-        {
-          "end_node": 8,
-          "end_time": "16:25",
-          "head_count": 68
-        },
-        {
-          "end_node": 9,
-          "end_time": "17:10",
-          "head_count": 1216
-        }
-      ]
-    },
     "2026-12-25": {
       "本部": [
         {
@@ -563,12 +477,12 @@
         {
           "end_node": 5,
           "end_time": "12:00",
-          "head_count": 548
+          "head_count": 466
         },
         {
           "end_node": 7,
           "end_time": "15:55",
-          "head_count": 761
+          "head_count": 771
         },
         {
           "end_node": 8,
@@ -583,7 +497,7 @@
         {
           "end_node": 11,
           "end_time": "21:10",
-          "head_count": 134
+          "head_count": 124
         }
       ],
       "顺德": [
@@ -595,7 +509,7 @@
         {
           "end_node": 4,
           "end_time": "11:45",
-          "head_count": 1933
+          "head_count": 1778
         },
         {
           "end_node": 5,
@@ -615,7 +529,7 @@
         {
           "end_node": 9,
           "end_time": "17:10",
-          "head_count": 742
+          "head_count": 843
         }
       ]
     },
@@ -636,7 +550,7 @@
         {
           "end_node": 8,
           "end_time": "16:25",
-          "head_count": 4719
+          "head_count": 4481
         }
       ]
     },
@@ -733,7 +647,7 @@
         {
           "end_node": 4,
           "end_time": "11:45",
-          "head_count": 1014
+          "head_count": 992
         },
         {
           "end_node": 5,
@@ -824,7 +738,7 @@
         {
           "end_node": 7,
           "end_time": "15:25",
-          "head_count": 1026
+          "head_count": 1039
         },
         {
           "end_node": 8,
@@ -835,6 +749,77 @@
           "end_node": 9,
           "end_time": "17:10",
           "head_count": 424
+        }
+      ]
+    },
+    "2026-12-30": {
+      "本部": [
+        {
+          "end_node": 2,
+          "end_time": "09:25",
+          "head_count": 691
+        },
+        {
+          "end_node": 4,
+          "end_time": "11:15",
+          "head_count": 500
+        },
+        {
+          "end_node": 5,
+          "end_time": "12:00",
+          "head_count": 1657
+        },
+        {
+          "end_node": 7,
+          "end_time": "15:55",
+          "head_count": 491
+        },
+        {
+          "end_node": 8,
+          "end_time": "16:55",
+          "head_count": 865
+        },
+        {
+          "end_node": 9,
+          "end_time": "17:40",
+          "head_count": 106
+        },
+        {
+          "end_node": 11,
+          "end_time": "21:10",
+          "head_count": 70
+        }
+      ],
+      "顺德": [
+        {
+          "end_node": 2,
+          "end_time": "09:55",
+          "head_count": 886
+        },
+        {
+          "end_node": 4,
+          "end_time": "11:45",
+          "head_count": 639
+        },
+        {
+          "end_node": 5,
+          "end_time": "12:30",
+          "head_count": 268
+        },
+        {
+          "end_node": 7,
+          "end_time": "15:25",
+          "head_count": 653
+        },
+        {
+          "end_node": 8,
+          "end_time": "16:25",
+          "head_count": 166
+        },
+        {
+          "end_node": 9,
+          "end_time": "17:10",
+          "head_count": 358
         }
       ]
     }
